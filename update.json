@@ -1,10 +1,10 @@
 {
-  "versionCode": 18,
-  "versionName": "3.3",
-  "apkUrl": "https://ghfast.top/https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/bf0e3be/dist-exam-latest.apk,https://ghproxy.net/https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/bf0e3be/dist-exam-latest.apk,https://gh-proxy.com/https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/bf0e3be/dist-exam-latest.apk,https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/bf0e3be/dist-exam-latest.apk,https://ghfast.top/https://cdn.jsdelivr.net/gh/zhxlmzhx/henan-luoyang-exam@bf0e3be/dist-exam-latest.apk,https://cdn.jsdelivr.net/gh/zhxlmzhx/henan-luoyang-exam@bf0e3be/dist-exam-latest.apk",
+  "versionCode": 19,
+  "versionName": "3.4",
+  "apkUrl": "https://ghfast.top/https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/705d931/dist-exam-latest.apk,https://ghproxy.net/https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/705d931/dist-exam-latest.apk,https://gh-proxy.com/https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/705d931/dist-exam-latest.apk,https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/705d931/dist-exam-latest.apk,https://ghfast.top/https://cdn.jsdelivr.net/gh/zhxlmzhx/henan-luoyang-exam@705d931/dist-exam-latest.apk,https://cdn.jsdelivr.net/gh/zhxlmzhx/henan-luoyang-exam@705d931/dist-exam-latest.apk",
   "size": 890230,
   "minSdk": 21,
   "targetSdk": 34,
   "force": false,
-  "notes": "阅读页按钮改为文字：返回、夜间 / 白天，可直接被读屏软件朗读\n按钮加了无障碍说明，读屏会念出点击后的效果\n其余功能与题库不变"
+  "notes": "目录从右下角移到顶部，与搜索、夜间 / 白天并列，读屏可朗读\n顶部标题与按钮字号加大，看得更清楚\n其余功能与题库不变"
 }
