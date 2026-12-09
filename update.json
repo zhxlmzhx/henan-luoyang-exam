@@ -1,0 +1,10 @@
+{
+  "versionCode": 9,
+  "versionName": "2.2",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/zhxlmzhx/henan-luoyang-exam@131fcc1/dist-exam-latest.apk",
+  "size": 238966,
+  "minSdk": 21,
+  "targetSdk": 34,
+  "force": false,
+  "notes": "更新源正式迁到 GitHub 仓库，地址固定、不再过期\n检查更新支持双地址：GitHub 直连失败时自动切到 jsDelivr 镜像\n题库 1798 题：中医基础理论 966、实用人体学 782、综合 50\n每题解析写明错在哪、为什么错、正确答案为什么对；错题本按科目分组；章节/随机/考试均可自选题量；左右滑动返回"
+}
