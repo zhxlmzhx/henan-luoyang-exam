@@ -1,10 +1,10 @@
 {
-  "versionCode": 12,
-  "versionName": "2.5",
-  "apkUrl": "https://cdn.jsdelivr.net/gh/zhxlmzhx/henan-luoyang-exam@b298060/dist-exam-latest.apk",
+  "versionCode": 13,
+  "versionName": "2.6",
+  "apkUrl": "https://ghfast.top/https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/ca61be7/dist-exam-latest.apk,https://ghproxy.net/https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/ca61be7/dist-exam-latest.apk,https://gh-proxy.com/https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/ca61be7/dist-exam-latest.apk,https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/ca61be7/dist-exam-latest.apk,https://cdn.jsdelivr.net/gh/zhxlmzhx/henan-luoyang-exam@ca61be7/dist-exam-latest.apk",
   "size": 570742,
   "minSdk": 21,
   "targetSdk": 34,
   "force": false,
-  "notes": "解析升级收官：全库 2950 道题，每条解析都不少于 60 字、平均约 100 字，统一按“考点＋正确答案依据＋错项逐项辨析”写成，并逐条对照教材表述\n修正 5 道题的选项与答案错位（骨的形态分类、肺门结构、气血屏障、胆的别称、气虚气滞），保证每题只有一个正确答案\n综合科目 1000 题，中医基础理论 1074 题，实用人体学 876 题\n错题本、收藏、练习进度全部保留，覆盖安装即可升级"
+  "notes": "修复“点立即更新却检测不到新版本”：更新清单改为 7 个地址依次尝试（GitHub 直连＋3 个国内可达镜像＋jsDelivr 三节点），任一地址连通即可拿到最新版本号，且一旦查到新版本立即停止，不再被缓存旧清单的节点拖慢\n安装包下载改为 5 个镜像逐个重试，某个地址打不开自动换下一个\n题库 2950 题不变，解析保持逐条详解\n覆盖安装保留错题本、收藏、进度"
 }
