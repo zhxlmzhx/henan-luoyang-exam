@@ -1,10 +1,10 @@
 {
-  "versionCode": 10,
-  "versionName": "2.3",
-  "apkUrl": "https://cdn.jsdelivr.net/gh/zhxlmzhx/henan-luoyang-exam@bcf515a/dist-exam-latest.apk",
-  "size": 267638,
+  "versionCode": 11,
+  "versionName": "2.4",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/zhxlmzhx/henan-luoyang-exam@e3b78f4/dist-exam-latest.apk",
+  "size": 505206,
   "minSdk": 21,
   "targetSdk": 34,
   "force": false,
-  "notes": "题库补到 2000 题：中医基础理论 1074、实用人体学 876、综合 50\n删掉 7 组同题干重复题，逐题核对单选唯一答案、多选至少两项正确\n选项顺序改为每题固定重排，正确答案均匀分布在 A/B/C/D，不再“全选 A 就满分”\n取消自定义更新源，更新地址固定为仓库内置地址\n返回上一层支持全屏任意位置左右滑动，垂直滚动不再误触；弹窗可用滑动关闭\n练习与考试结果页显示总题数、答对、答错、用时、总分；考试错题自动进错题本并附正解与解析"
+  "notes": "系统导航左右滑、返回键改为返回上一界面，不再直接退出到桌面\n综合科目由 50 题扩充到 1000 题，全库共 2950 题（中医基础理论 1074、实用人体学 876、综合 1000）\n重写 1417 道过短解析，逐题讲清考点、错项错在哪、正确答案依据哪条教材结论；错题本同步显示新解析\n覆盖安装保留错题本、收藏、练习进度"
 }
