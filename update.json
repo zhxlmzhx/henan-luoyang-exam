@@ -1,10 +1,10 @@
 {
-  "versionCode": 16,
-  "versionName": "3.1",
-  "apkUrl": "https://ghfast.top/https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/5287cca/dist-exam-latest.apk,https://ghproxy.net/https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/5287cca/dist-exam-latest.apk,https://gh-proxy.com/https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/5287cca/dist-exam-latest.apk,https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/5287cca/dist-exam-latest.apk,https://ghfast.top/https://cdn.jsdelivr.net/gh/zhxlmzhx/henan-luoyang-exam@5287cca/dist-exam-latest.apk,https://cdn.jsdelivr.net/gh/zhxlmzhx/henan-luoyang-exam@5287cca/dist-exam-latest.apk",
-  "size": 767350,
+  "versionCode": 17,
+  "versionName": "3.2",
+  "apkUrl": "https://ghfast.top/https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/71b6d9d/dist-exam-latest.apk,https://ghproxy.net/https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/71b6d9d/dist-exam-latest.apk,https://gh-proxy.com/https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/71b6d9d/dist-exam-latest.apk,https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/71b6d9d/dist-exam-latest.apk,https://ghfast.top/https://cdn.jsdelivr.net/gh/zhxlmzhx/henan-luoyang-exam@71b6d9d/dist-exam-latest.apk,https://cdn.jsdelivr.net/gh/zhxlmzhx/henan-luoyang-exam@71b6d9d/dist-exam-latest.apk",
+  "size": 890230,
   "minSdk": 21,
   "targetSdk": 34,
   "force": false,
-  "notes": "界面与解析优化：首页只留标题，去掉顶栏题量、首页副标题与章节题数；取消屏幕中间左右滑动返回（连同那行提示），返回统一交给系统导航手势与返回键\n答错时改为逐项对照：先说你选的那一项错在哪（取该题解析原文），再讲正确答案为什么对，不再套同一句话\n解析正文改为 15px 深色字、行距放宽，红色提示同步放大加深\n题序按难度均匀编排，每题标注难度星级，简单题与难题交错出现\n综合科目扩至 2000 题，新增题目全部按教材知识点对照命制，全库去重，单选唯一答案、多选至少两项\n题库总量 4516 题（中医 1640／人体 876／综合 2000）"
+  "notes": "新增“复习”板块，软件内可直接读《中医基础理论》全书\n新增关键词搜索与目录跳章，点标题即可跳到对应章节\n新增夜间模式，黑底白字更护眼\n简化检查更新的版本说明，优化界面细节与稳定性"
 }
