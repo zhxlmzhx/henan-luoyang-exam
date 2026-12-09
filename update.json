@@ -1,10 +1,10 @@
 {
-  "versionCode": 14,
-  "versionName": "2.7",
-  "apkUrl": "https://ghfast.top/https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/33b2756/dist-exam-latest.apk,https://ghproxy.net/https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/33b2756/dist-exam-latest.apk,https://gh-proxy.com/https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/33b2756/dist-exam-latest.apk,https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/33b2756/dist-exam-latest.apk,https://cdn.jsdelivr.net/gh/zhxlmzhx/henan-luoyang-exam@33b2756/dist-exam-latest.apk",
-  "size": 574838,
+  "versionCode": 15,
+  "versionName": "3.0",
+  "apkUrl": "https://ghfast.top/https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/22ac6c9/dist-exam-latest.apk,https://ghproxy.net/https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/22ac6c9/dist-exam-latest.apk,https://gh-proxy.com/https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/22ac6c9/dist-exam-latest.apk,https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/22ac6c9/dist-exam-latest.apk,https://cdn.jsdelivr.net/gh/zhxlmzhx/henan-luoyang-exam@22ac6c9/dist-exam-latest.apk",
+  "size": 636278,
   "minSdk": 21,
   "targetSdk": 34,
   "force": false,
-  "notes": "滑动手势收窄防误触：去掉全屏任意滑动都返回，改为只在屏幕中间区域快速横滑才返回上一层\n左右边缘滑动交还系统导航手势，系统返回只回上一界面、不再退出桌面\n水平位移需达到 90px 且为垂直位移 2 倍以上才触发，斜着划、慢拖、短划都不会误返回\n更新检查走 7 个地址、安装包下载走 5 个镜像，打不开自动换下一个\n题库 2950 题，覆盖安装保留错题本、收藏、进度"
+  "notes": "中医基础理论题库按教材逐章重编：依据蒋燕主编《中医基础理论》（大字版·中国盲文出版社2014）新增629道原书对照题\n覆盖绪论、阴阳五行、藏象、精气血津液神、病因与发病、病机、防治原则全部知识要点\n解析按“原书章节＋原文结论＋错项逐项辨析”写成，答案与原书表述一致，单选唯一答案、多选至少两项\n题库增至3516题（中医1640／人体876／综合1000），全库按题干去重\n覆盖安装保留错题本、收藏与练习进度"
 }
