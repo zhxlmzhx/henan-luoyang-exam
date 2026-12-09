@@ -1,10 +1,10 @@
 {
-  "versionCode": 11,
-  "versionName": "2.4",
-  "apkUrl": "https://cdn.jsdelivr.net/gh/zhxlmzhx/henan-luoyang-exam@e3b78f4/dist-exam-latest.apk",
-  "size": 505206,
+  "versionCode": 12,
+  "versionName": "2.5",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/zhxlmzhx/henan-luoyang-exam@b298060/dist-exam-latest.apk",
+  "size": 570742,
   "minSdk": 21,
   "targetSdk": 34,
   "force": false,
-  "notes": "系统导航左右滑、返回键改为返回上一界面，不再直接退出到桌面\n综合科目由 50 题扩充到 1000 题，全库共 2950 题（中医基础理论 1074、实用人体学 876、综合 1000）\n重写 1417 道过短解析，逐题讲清考点、错项错在哪、正确答案依据哪条教材结论；错题本同步显示新解析\n覆盖安装保留错题本、收藏、练习进度"
+  "notes": "解析升级收官：全库 2950 道题，每条解析都不少于 60 字、平均约 100 字，统一按“考点＋正确答案依据＋错项逐项辨析”写成，并逐条对照教材表述\n修正 5 道题的选项与答案错位（骨的形态分类、肺门结构、气血屏障、胆的别称、气虚气滞），保证每题只有一个正确答案\n综合科目 1000 题，中医基础理论 1074 题，实用人体学 876 题\n错题本、收藏、练习进度全部保留，覆盖安装即可升级"
 }
