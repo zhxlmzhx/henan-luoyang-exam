@@ -1,10 +1,10 @@
 {
-  "versionCode": 17,
-  "versionName": "3.2",
-  "apkUrl": "https://ghfast.top/https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/8d99c72/dist-exam-latest.apk,https://ghproxy.net/https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/8d99c72/dist-exam-latest.apk,https://gh-proxy.com/https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/8d99c72/dist-exam-latest.apk,https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/8d99c72/dist-exam-latest.apk,https://ghfast.top/https://cdn.jsdelivr.net/gh/zhxlmzhx/henan-luoyang-exam@8d99c72/dist-exam-latest.apk,https://cdn.jsdelivr.net/gh/zhxlmzhx/henan-luoyang-exam@8d99c72/dist-exam-latest.apk",
+  "versionCode": 18,
+  "versionName": "3.3",
+  "apkUrl": "https://ghfast.top/https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/bf0e3be/dist-exam-latest.apk,https://ghproxy.net/https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/bf0e3be/dist-exam-latest.apk,https://gh-proxy.com/https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/bf0e3be/dist-exam-latest.apk,https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/bf0e3be/dist-exam-latest.apk,https://ghfast.top/https://cdn.jsdelivr.net/gh/zhxlmzhx/henan-luoyang-exam@bf0e3be/dist-exam-latest.apk,https://cdn.jsdelivr.net/gh/zhxlmzhx/henan-luoyang-exam@bf0e3be/dist-exam-latest.apk",
   "size": 890230,
   "minSdk": 21,
   "targetSdk": 34,
   "force": false,
-  "notes": "新增“复习”板块，软件内可直接读《中医基础理论》全书\n新增关键词搜索与目录跳章，点标题即可跳到对应章节\n新增夜间模式，黑底白字更护眼\n简化检查更新的版本说明，优化界面细节与稳定性"
+  "notes": "阅读页按钮改为文字：返回、夜间 / 白天，可直接被读屏软件朗读\n按钮加了无障碍说明，读屏会念出点击后的效果\n其余功能与题库不变"
 }
