@@ -1,10 +1,10 @@
 {
-  "versionCode": 19,
-  "versionName": "3.4",
-  "apkUrl": "https://ghfast.top/https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/705d931/dist-exam-latest.apk,https://ghproxy.net/https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/705d931/dist-exam-latest.apk,https://gh-proxy.com/https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/705d931/dist-exam-latest.apk,https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/705d931/dist-exam-latest.apk,https://ghfast.top/https://cdn.jsdelivr.net/gh/zhxlmzhx/henan-luoyang-exam@705d931/dist-exam-latest.apk,https://cdn.jsdelivr.net/gh/zhxlmzhx/henan-luoyang-exam@705d931/dist-exam-latest.apk",
+  "versionCode": 20,
+  "versionName": "3.5",
+  "apkUrl": "https://ghfast.top/https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/085f629/dist-exam-latest.apk,https://ghproxy.net/https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/085f629/dist-exam-latest.apk,https://gh-proxy.com/https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/085f629/dist-exam-latest.apk,https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/085f629/dist-exam-latest.apk,https://ghfast.top/https://cdn.jsdelivr.net/gh/zhxlmzhx/henan-luoyang-exam@085f629/dist-exam-latest.apk,https://cdn.jsdelivr.net/gh/zhxlmzhx/henan-luoyang-exam@085f629/dist-exam-latest.apk",
   "size": 890230,
   "minSdk": 21,
   "targetSdk": 34,
   "force": false,
-  "notes": "目录从右下角移到顶部，与搜索、夜间 / 白天并列，读屏可朗读\n顶部标题与按钮字号加大，看得更清楚\n其余功能与题库不变"
+  "notes": "阅读改为一页一节：章首页显示章名与本节列表，每节单独一页\n顶部新增上一页 / 下一页，并显示第几页 / 共几页\n目录标出当前所在页，翻页更顺，长章节不再一次加载"
 }
