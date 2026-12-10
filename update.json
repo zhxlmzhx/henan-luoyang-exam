@@ -1,14 +1,15 @@
 {
-  "versionCode": 28,
-  "versionName": "4.3",
-  "apkUrl": "https://ghfast.top/https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/243aaff/dist-exam-latest.apk,https://ghproxy.net/https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/243aaff/dist-exam-latest.apk,https://gh-proxy.com/https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/243aaff/dist-exam-latest.apk,https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/243aaff/dist-exam-latest.apk,https://ghfast.top/https://cdn.jsdelivr.net/gh/zhxlmzhx/henan-luoyang-exam@243aaff/dist-exam-latest.apk,https://cdn.jsdelivr.net/gh/zhxlmzhx/henan-luoyang-exam@243aaff/dist-exam-latest.apk",
+  "versionCode": 29,
+  "versionName": "4.4",
+  "apkUrl": "https://ghfast.top/https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/6127a12/dist-exam-latest.apk,https://ghproxy.net/https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/6127a12/dist-exam-latest.apk,https://gh-proxy.com/https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/6127a12/dist-exam-latest.apk,https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/6127a12/dist-exam-latest.apk,https://ghfast.top/https://cdn.jsdelivr.net/gh/zhxlmzhx/henan-luoyang-exam@6127a12/dist-exam-latest.apk,https://cdn.jsdelivr.net/gh/zhxlmzhx/henan-luoyang-exam@6127a12/dist-exam-latest.apk",
   "size": 2176374,
   "minSdk": 21,
   "targetSdk": 34,
   "force": false,
   "notes": [
-    "首页三个科目条改成「已练 X / 3000 题」，一眼看出练了多少、总共多少",
-    "还加了一条进度条，练到哪一目了然",
-    "中医 3000、人体 3000、综合 4000，总题量不变"
+    "修复网页版打开时误报「内核版本过低、页面无法启动」",
+    "启动改为显示加载进度，加载完自动进入",
+    "真出错才提示，并给了重新加载按钮",
+    "题库和做题记录都没动"
   ]
 }
