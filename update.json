@@ -1,15 +1,15 @@
 {
-  "versionCode": 26,
-  "versionName": "4.1",
-  "apkUrl": "https://ghfast.top/https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/e1206dc/dist-exam-latest.apk,https://ghproxy.net/https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/e1206dc/dist-exam-latest.apk,https://gh-proxy.com/https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/e1206dc/dist-exam-latest.apk,https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/e1206dc/dist-exam-latest.apk,https://ghfast.top/https://cdn.jsdelivr.net/gh/zhxlmzhx/henan-luoyang-exam@e1206dc/dist-exam-latest.apk,https://cdn.jsdelivr.net/gh/zhxlmzhx/henan-luoyang-exam@e1206dc/dist-exam-latest.apk",
-  "size": 2172278,
+  "versionCode": 27,
+  "versionName": "4.2",
+  "apkUrl": "https://ghfast.top/https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/92f7f9e/dist-exam-latest.apk,https://ghproxy.net/https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/92f7f9e/dist-exam-latest.apk,https://gh-proxy.com/https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/92f7f9e/dist-exam-latest.apk,https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/92f7f9e/dist-exam-latest.apk,https://ghfast.top/https://cdn.jsdelivr.net/gh/zhxlmzhx/henan-luoyang-exam@92f7f9e/dist-exam-latest.apk,https://cdn.jsdelivr.net/gh/zhxlmzhx/henan-luoyang-exam@92f7f9e/dist-exam-latest.apk",
+  "size": 2176374,
   "minSdk": 21,
   "targetSdk": 34,
   "force": false,
   "notes": [
-    "逐题复核一万道题：没有重复题干，单选都只有一个正确答案",
-    "干扰项换成书里的同类术语，错句读起来通顺，解析写清改了哪个字",
-    "综合题题干带上两本教材的原句开头，更容易对上知识点",
-    "阅读、错题本、模拟考试的使用方式不变"
+    "章节练习、章节报告按教材顺序排列，不再乱序",
+    "中医基础理论：绪论到第七章依次排",
+    "实用人体学：绪论到第十二章依次排",
+    "综合题按人体学的章序排，找章节更快"
   ]
 }
