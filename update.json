@@ -1,14 +1,16 @@
 {
-  "versionCode": 24,
-  "versionName": "3.9",
-  "apkUrl": "https://ghfast.top/https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/e57825a/dist-exam-latest.apk,https://ghproxy.net/https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/e57825a/dist-exam-latest.apk,https://gh-proxy.com/https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/e57825a/dist-exam-latest.apk,https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/e57825a/dist-exam-latest.apk,https://ghfast.top/https://cdn.jsdelivr.net/gh/zhxlmzhx/henan-luoyang-exam@e57825a/dist-exam-latest.apk,https://cdn.jsdelivr.net/gh/zhxlmzhx/henan-luoyang-exam@e57825a/dist-exam-latest.apk",
-  "size": 447862,
+  "versionCode": 25,
+  "versionName": "4.0",
+  "apkUrl": "https://ghfast.top/https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/1a9982c/dist-exam-latest.apk,https://ghproxy.net/https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/1a9982c/dist-exam-latest.apk,https://gh-proxy.com/https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/1a9982c/dist-exam-latest.apk,https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/1a9982c/dist-exam-latest.apk,https://ghfast.top/https://cdn.jsdelivr.net/gh/zhxlmzhx/henan-luoyang-exam@1a9982c/dist-exam-latest.apk,https://cdn.jsdelivr.net/gh/zhxlmzhx/henan-luoyang-exam@1a9982c/dist-exam-latest.apk",
+  "size": 2393462,
   "minSdk": 21,
   "targetSdk": 34,
   "force": false,
   "notes": [
-    "下架《实用人体学》与全部解剖、跨学科题",
-    "题库保留中医基础理论 1640 道",
-    "界面按单册教材调整，模拟考试更顺"
+    "重新上架《实用人体学》，上下册合成一本，可整本阅读",
+    "题库扩到 10000 道：中医 3000、人体 3000、两科综合 4000",
+    "每题解析都给出教材原句和章节，答错能对照原文",
+    "答案位置与难度做了分散，不再一串简单题或全是同一选项",
+    "首页恢复刷中医／刷解剖／综合切换，模拟考试更顺"
   ]
 }
