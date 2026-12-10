@@ -1,10 +1,14 @@
 {
-  "versionCode": 23,
-  "versionName": "3.8",
-  "apkUrl": "https://ghfast.top/https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/a2ea2a5/dist-exam-latest.apk,https://ghproxy.net/https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/a2ea2a5/dist-exam-latest.apk,https://gh-proxy.com/https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/a2ea2a5/dist-exam-latest.apk,https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/a2ea2a5/dist-exam-latest.apk,https://ghfast.top/https://cdn.jsdelivr.net/gh/zhxlmzhx/henan-luoyang-exam@a2ea2a5/dist-exam-latest.apk,https://cdn.jsdelivr.net/gh/zhxlmzhx/henan-luoyang-exam@a2ea2a5/dist-exam-latest.apk",
-  "size": 1181046,
+  "versionCode": 24,
+  "versionName": "3.9",
+  "apkUrl": "https://ghfast.top/https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/e57825a/dist-exam-latest.apk,https://ghproxy.net/https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/e57825a/dist-exam-latest.apk,https://gh-proxy.com/https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/e57825a/dist-exam-latest.apk,https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/e57825a/dist-exam-latest.apk,https://ghfast.top/https://cdn.jsdelivr.net/gh/zhxlmzhx/henan-luoyang-exam@e57825a/dist-exam-latest.apk,https://cdn.jsdelivr.net/gh/zhxlmzhx/henan-luoyang-exam@e57825a/dist-exam-latest.apk",
+  "size": 447862,
   "minSdk": 21,
   "targetSdk": 34,
   "force": false,
-  "notes": "新增《实用人体学》上、下册全书，复习里可按章按节翻页阅读，支持搜索、目录和夜间模式\n人体题增到 1454 道，新增 613 道，每题解析都带教材原文\n删掉重复题，按由易到难出题，去掉难度星级\n答错时分别讲清你选的项和正确答案的差别\n更流畅了，翻页和答题不卡顿"
+  "notes": [
+    "下架《实用人体学》与全部解剖、跨学科题",
+    "题库保留中医基础理论 1640 道",
+    "界面按单册教材调整，模拟考试更顺"
+  ]
 }
