@@ -1,15 +1,16 @@
 {
-  "versionCode": 29,
-  "versionName": "4.4",
-  "apkUrl": "https://ghfast.top/https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/01b5849/dist-exam-latest.apk,https://ghproxy.net/https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/01b5849/dist-exam-latest.apk,https://gh-proxy.com/https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/01b5849/dist-exam-latest.apk,https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/01b5849/dist-exam-latest.apk,https://ghfast.top/https://cdn.jsdelivr.net/gh/zhxlmzhx/henan-luoyang-exam@01b5849/dist-exam-latest.apk,https://cdn.jsdelivr.net/gh/zhxlmzhx/henan-luoyang-exam@01b5849/dist-exam-latest.apk",
-  "size": 2176374,
+  "versionCode": 30,
+  "versionName": "5.0",
+  "apkUrl": "https://ghfast.top/https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/f12b904/dist-exam-latest.apk,https://ghproxy.net/https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/f12b904/dist-exam-latest.apk,https://gh-proxy.com/https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/f12b904/dist-exam-latest.apk,https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/f12b904/dist-exam-latest.apk,https://ghfast.top/https://cdn.jsdelivr.net/gh/zhxlmzhx/henan-luoyang-exam@f12b904/dist-exam-latest.apk,https://cdn.jsdelivr.net/gh/zhxlmzhx/henan-luoyang-exam@f12b904/dist-exam-latest.apk",
+  "size": 2159990,
   "minSdk": 21,
   "targetSdk": 34,
   "force": false,
   "notes": [
-    "修复网页版打开时误报「内核版本过低、页面无法启动」",
-    "启动改为显示加载进度，加载完自动进入",
-    "真出错才提示，并给了重新加载按钮",
-    "题库和做题记录都没动"
+    "题库全面体检，解析里的教材原句全部改回书中原文",
+    "综合题题干被截断的括号、重复标签已清理",
+    "解析中与实际选项不符的说法已改正",
+    "中医章节按原书改为绪论＋第一至第六章",
+    "做题记录、错题本都保留，覆盖安装即可"
   ]
 }
