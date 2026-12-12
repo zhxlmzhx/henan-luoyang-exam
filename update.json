@@ -1,10 +1,10 @@
 {
-  "versionCode": 59,
-  "versionName": "7.6",
-  "apkUrl": "https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/main/dist-exam-v7.6.apk,https://ghfast.top/https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/main/dist-exam-v7.6.apk,https://ghproxy.net/https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/main/dist-exam-v7.6.apk,https://gh-proxy.com/https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/main/dist-exam-v7.6.apk,https://cdn.jsdelivr.net/gh/zhxlmzhx/henan-luoyang-exam@main/dist-exam-v7.6.apk",
-  "size": 2139510,
+  "versionCode": 63,
+  "versionName": "8.0",
+  "apkUrl": "https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/main/dist-exam-v8.0.apk,https://ghfast.top/https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/main/dist-exam-v8.0.apk,https://ghproxy.net/https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/main/dist-exam-v8.0.apk,https://gh-proxy.com/https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/main/dist-exam-v8.0.apk,https://cdn.jsdelivr.net/gh/zhxlmzhx/henan-luoyang-exam@main/dist-exam-v8.0.apk",
+  "size": 2278774,
   "minSdk": 21,
   "targetSdk": 34,
   "force": false,
-  "notes": "中医与综合题目全部改为理解型，不再考背诵原文；新增 AI 出题与 AI 答疑（底部第四栏）。注意：中医、综合的旧做题记录、错题与收藏会清空，人体部分不受影响。"
+  "notes": "AI 出题与 AI 问答提速：问答约 2 秒答完，出 5 题约 5 秒、10 题约 8 秒，第一道题 3 秒左右先出来。问答里的教材原文改由程序逐字贴出，保证能在书上查到；出题加强质检，多选每个正确项都必须有原文依据。"
 }
