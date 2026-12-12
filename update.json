@@ -1,10 +1,10 @@
 {
-  "versionCode": 55,
-  "versionName": "7.5",
-  "apkUrl": "https://aka.doubaocdn.com/s/VZnBXnrLjm,https://ghfast.top/https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/f79678d/dist-exam-latest.apk,https://ghproxy.net/https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/f79678d/dist-exam-latest.apk,https://gh-proxy.com/https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/f79678d/dist-exam-latest.apk,https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/f79678d/dist-exam-latest.apk,https://ghfast.top/https://cdn.jsdelivr.net/gh/zhxlmzhx/henan-luoyang-exam@f79678d/dist-exam-latest.apk,https://cdn.jsdelivr.net/gh/zhxlmzhx/henan-luoyang-exam@f79678d/dist-exam-latest.apk",
-  "size": 2377078,
+  "versionCode": 59,
+  "versionName": "7.6",
+  "apkUrl": "https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/main/dist-exam-v7.6.apk,https://ghfast.top/https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/main/dist-exam-v7.6.apk,https://ghproxy.net/https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/main/dist-exam-v7.6.apk,https://gh-proxy.com/https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/main/dist-exam-v7.6.apk,https://cdn.jsdelivr.net/gh/zhxlmzhx/henan-luoyang-exam@main/dist-exam-v7.6.apk",
+  "size": 2139510,
   "minSdk": 21,
   "targetSdk": 34,
   "force": false,
-  "notes": "新增重点大纲 500 道人体学题\n答错解析改为逐段讲解\n500 题考试切换更快不卡\n做题记录与收藏全部保留"
+  "notes": "中医与综合题目全部改为理解型，不再考背诵原文；新增 AI 出题与 AI 答疑（底部第四栏）。注意：中医、综合的旧做题记录、错题与收藏会清空，人体部分不受影响。"
 }
