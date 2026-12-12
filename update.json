@@ -1,10 +1,10 @@
 {
-  "versionCode": 64,
-  "versionName": "8.1",
-  "apkUrl": "https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/main/dist-exam-v8.1.apk,https://ghfast.top/https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/main/dist-exam-v8.1.apk,https://ghproxy.net/https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/main/dist-exam-v8.1.apk,https://gh-proxy.com/https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/main/dist-exam-v8.1.apk,https://cdn.jsdelivr.net/gh/zhxlmzhx/henan-luoyang-exam@main/dist-exam-v8.1.apk",
-  "size": 2278774,
+  "versionCode": 66,
+  "versionName": "8.3",
+  "apkUrl": "https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/main/dist-exam-v8.3.apk,https://ghfast.top/https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/main/dist-exam-v8.3.apk,https://ghproxy.net/https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/main/dist-exam-v8.3.apk,https://gh-proxy.com/https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/main/dist-exam-v8.3.apk,https://cdn.jsdelivr.net/gh/zhxlmzhx/henan-luoyang-exam@main/dist-exam-v8.3.apk",
+  "size": 2282870,
   "minSdk": 21,
   "targetSdk": 34,
   "force": false,
-  "notes": "修复软件内更新连不上服务器的问题：更新清单与安装包都改成 5 条线路自动切换；全部线路都不通时，会弹出“用浏览器下载”按钮，不再只提示检查失败。"
+  "notes": "AI 对话页专项优化：①删除右上角设置按钮，用户无法自行更改接口与钥匙；②修复点“出题”后弹层卡住、上下滑不动的问题；③修复对话记录超过 30 条后“开始做题”按钮错位、可能打开别的题的问题；④流式回答不再可能写到别的气泡；⑤回答失败可直接点“重试这个问题”；⑥带“题”字的问句不再被误当成出题命令；⑦回车/软键盘发送键生效，发完自动滚到底；⑧读屏不再逐字播报，只在回答完成时提示一次。"
 }
