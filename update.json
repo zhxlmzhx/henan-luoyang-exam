@@ -1,10 +1,10 @@
 {
-  "versionCode": 63,
-  "versionName": "8.0",
-  "apkUrl": "https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/main/dist-exam-v8.0.apk,https://ghfast.top/https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/main/dist-exam-v8.0.apk,https://ghproxy.net/https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/main/dist-exam-v8.0.apk,https://gh-proxy.com/https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/main/dist-exam-v8.0.apk,https://cdn.jsdelivr.net/gh/zhxlmzhx/henan-luoyang-exam@main/dist-exam-v8.0.apk",
+  "versionCode": 64,
+  "versionName": "8.1",
+  "apkUrl": "https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/main/dist-exam-v8.1.apk,https://ghfast.top/https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/main/dist-exam-v8.1.apk,https://ghproxy.net/https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/main/dist-exam-v8.1.apk,https://gh-proxy.com/https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/main/dist-exam-v8.1.apk,https://cdn.jsdelivr.net/gh/zhxlmzhx/henan-luoyang-exam@main/dist-exam-v8.1.apk",
   "size": 2278774,
   "minSdk": 21,
   "targetSdk": 34,
   "force": false,
-  "notes": "AI 出题与 AI 问答提速：问答约 2 秒答完，出 5 题约 5 秒、10 题约 8 秒，第一道题 3 秒左右先出来。问答里的教材原文改由程序逐字贴出，保证能在书上查到；出题加强质检，多选每个正确项都必须有原文依据。"
+  "notes": "修复软件内更新连不上服务器的问题：更新清单与安装包都改成 5 条线路自动切换；全部线路都不通时，会弹出“用浏览器下载”按钮，不再只提示检查失败。"
 }
