@@ -1,16 +1,17 @@
 {
-  "versionCode": 30,
-  "versionName": "5.0",
-  "apkUrl": "https://ghfast.top/https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/f12b904/dist-exam-latest.apk,https://ghproxy.net/https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/f12b904/dist-exam-latest.apk,https://gh-proxy.com/https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/f12b904/dist-exam-latest.apk,https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/f12b904/dist-exam-latest.apk,https://ghfast.top/https://cdn.jsdelivr.net/gh/zhxlmzhx/henan-luoyang-exam@f12b904/dist-exam-latest.apk,https://cdn.jsdelivr.net/gh/zhxlmzhx/henan-luoyang-exam@f12b904/dist-exam-latest.apk",
-  "size": 2159990,
+  "versionCode": 55,
+  "versionName": "7.5",
+  "apkUrl": "https://aka.doubaocdn.com/s/VZnBXnrLjm,https://ghfast.top/https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/f79678d/dist-exam-latest.apk,https://ghproxy.net/https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/f79678d/dist-exam-latest.apk,https://gh-proxy.com/https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/f79678d/dist-exam-latest.apk,https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/f79678d/dist-exam-latest.apk,https://ghfast.top/https://cdn.jsdelivr.net/gh/zhxlmzhx/henan-luoyang-exam@f79678d/dist-exam-latest.apk,https://cdn.jsdelivr.net/gh/zhxlmzhx/henan-luoyang-exam@f79678d/dist-exam-latest.apk",
+  "size": 2377078,
   "minSdk": 21,
   "targetSdk": 34,
   "force": false,
   "notes": [
-    "题库全面体检，解析里的教材原句全部改回书中原文",
-    "综合题题干被截断的括号、重复标签已清理",
-    "解析中与实际选项不符的说法已改正",
-    "中医章节按原书改为绪论＋第一至第六章",
-    "做题记录、错题本都保留，覆盖安装即可"
+    "新增「重点大纲」实用人体学 500 道大纲题，含章节练习、随机练习、模拟考试、错题本、收藏",
+    "答错解析重做：先说你选的为什么错，再给正确答案和理由，最后是本题讲解与考点",
+    "解析按段落拆分，读屏可逐段朗读，不再一口气念完",
+    "滑动与切题更顺：考试 500 题切换由 11ms 降到 2ms，交卷不再卡顿",
+    "去掉顶栏毛玻璃与列表重复重绘，长列表滚动更跟手",
+    "做题记录、错题本、收藏都保留，覆盖安装即可"
   ]
 }
