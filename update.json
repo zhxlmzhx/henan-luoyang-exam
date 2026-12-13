@@ -1,10 +1,10 @@
 {
-  "versionCode": 67,
-  "versionName": "8.4",
-  "apkUrl": "https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/main/dist-exam-v8.4.apk,https://ghfast.top/https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/main/dist-exam-v8.4.apk,https://gh-proxy.com/https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/main/dist-exam-v8.4.apk,https://ghproxy.net/https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/main/dist-exam-v8.4.apk,https://cdn.jsdelivr.net/gh/zhxlmzhx/henan-luoyang-exam@main/dist-exam-v8.4.apk?v=67",
-  "size": 2282870,
+  "versionCode": 70,
+  "versionName": "8.7",
+  "apkUrl": "https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/main/dist-exam-v8.7.apk,https://ghfast.top/https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/main/dist-exam-v8.7.apk,https://gh-proxy.com/https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/main/dist-exam-v8.7.apk,https://ghproxy.net/https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/main/dist-exam-v8.7.apk,https://cdn.jsdelivr.net/gh/zhxlmzhx/henan-luoyang-exam@main/dist-exam-v8.7.apk?v=70",
+  "size": 1721718,
   "minSdk": 21,
   "targetSdk": 34,
   "force": false,
-  "notes": "AI 改为整段出完再显示：问答不再逐字刷新，先提示“正在思考”，整段回答收好一次性上屏；出题只显示进度，全部出完才给题卡，避免先给一半题、做完卡在“正在加载”。修复后台出完题后刷新正在作答的卷子导致卡死的 bug；删掉底部重复的加载横条；出题未完成时再点出题会有提示。"
+  "notes": "综合题改为中医、人体两科混排，一题只考一科；基础题占六成、理解两成半、拔高一点五成，20/50/100 题都按这个配比随机；单选正确项 A/B/C/D 各约四分之一。修复章节练习标题写第 X 章却出别章题的串题问题，同卷不重复。AI 首次提问提速（约 1.5 秒整段出完），出题一次给全、少给会明说。题库去重后共 6003 道，相关旧记录自动清理。"
 }
