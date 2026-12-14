@@ -1,10 +1,10 @@
 {
-  "versionCode": 76,
-  "versionName": "8.9",
-  "apkUrl": "https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/main/dist-exam-v8.9.apk,https://ghfast.top/https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/main/dist-exam-v8.9.apk,https://gh-proxy.com/https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/main/dist-exam-v8.9.apk,https://ghproxy.net/https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/main/dist-exam-v8.9.apk,https://cdn.jsdelivr.net/gh/zhxlmzhx/henan-luoyang-exam@main/dist-exam-v8.9.apk?v=76",
-  "size": 1803638,
+  "versionCode": 78,
+  "versionName": "8.9.2",
+  "apkUrl": "https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/main/dist-exam-v8.9.2.apk,https://ghfast.top/https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/main/dist-exam-v8.9.2.apk,https://gh-proxy.com/https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/main/dist-exam-v8.9.2.apk,https://ghproxy.net/https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/main/dist-exam-v8.9.2.apk,https://cdn.jsdelivr.net/gh/zhxlmzhx/henan-luoyang-exam@main/dist-exam-v8.9.2.apk?v=78",
+  "size": 1807734,
   "minSdk": 21,
   "targetSdk": 34,
   "force": false,
-  "notes": "重点知识点全部按大纲文件重做：170 个知识点、8 章 23 节，按骨学、肌学再分小节；点进去先显示大纲原话，教材原文折叠在下面，不出大纲外的内容。大纲题库修掉 209 道题的跨章错位选项，基础题占六成。AI 回答被截断会自动续写，不会半截停住；收藏、题量、提示条都能被 TalkBack 读出来。"
+  "notes": "本次重点优化流畅性和卡顿，并延续上一版全部修复。答题时不再整页重绘：选完答案只补解析、切下一题只换题干和选项，大题库下翻题更跟手，TalkBack 的焦点也不会被冲掉；提交后解析定位不再做平滑滚动动画，低配机更顺。上一版的内容都在：重点知识点全部按大纲文件重做（170 个知识点、8 章 23 节，骨学、肌学再分小节，点进去先显示大纲原话），大纲题库修掉 209 道跨章错位选项、基础题占六成，AI 回答被截断会自动续写，提示和确认框一律显示在屏幕正中。"
 }
