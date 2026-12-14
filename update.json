@@ -1,10 +1,11 @@
+Enter file contents here
 {
-  "versionCode": 70,
-  "versionName": "8.7",
-  "apkUrl": "https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/main/dist-exam-v8.7.apk,https://ghfast.top/https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/main/dist-exam-v8.7.apk,https://gh-proxy.com/https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/main/dist-exam-v8.7.apk,https://ghproxy.net/https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/main/dist-exam-v8.7.apk,https://cdn.jsdelivr.net/gh/zhxlmzhx/henan-luoyang-exam@main/dist-exam-v8.7.apk?v=70",
-  "size": 1721718,
+  "versionCode": 76,
+  "versionName": "8.9",
+  "apkUrl": "https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/main/dist-exam-v8.9.apk,https://ghfast.top/https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/main/dist-exam-v8.9.apk,https://gh-proxy.com/https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/main/dist-exam-v8.9.apk,https://ghproxy.net/https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/main/dist-exam-v8.9.apk,https://cdn.jsdelivr.net/gh/zhxlmzhx/henan-luoyang-exam@main/dist-exam-v8.9.apk?v=76",
+  "size": 1803638,
   "minSdk": 21,
   "targetSdk": 34,
   "force": false,
-  "notes": "综合题改为中医、人体两科混排，一题只考一科；基础题占六成、理解两成半、拔高一点五成，20/50/100 题都按这个配比随机；单选正确项 A/B/C/D 各约四分之一。修复章节练习标题写第 X 章却出别章题的串题问题，同卷不重复。AI 首次提问提速（约 1.5 秒整段出完），出题一次给全、少给会明说。题库去重后共 6003 道，相关旧记录自动清理。"
+  "notes": "重点知识点全部按大纲文件重做：170 个知识点、8 章 23 节，按骨学、肌学再分小节；点进去先显示大纲原话，教材原文折叠在下面，不出大纲外的内容。大纲题库修掉 209 道题的跨章错位选项，基础题占六成。AI 回答被截断会自动续写，不会半截停住；收藏、题量、提示条都能被 TalkBack 读出来。"
 }
