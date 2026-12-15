@@ -1,10 +1,10 @@
 {
-  "versionCode": 82,
-  "versionName": "8.10.3",
-  "apkUrl": "https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/main/dist-exam-v8.10.3.apk,https://ghfast.top/https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/main/dist-exam-v8.10.3.apk,https://gh-proxy.com/https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/main/dist-exam-v8.10.3.apk,https://ghproxy.net/https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/main/dist-exam-v8.10.3.apk,https://cdn.jsdelivr.net/gh/zhxlmzhx/henan-luoyang-exam@main/dist-exam-v8.10.3.apk?v=82",
-  "size": 2372982,
+  "versionCode": 83,
+  "versionName": "8.10.4",
+  "apkUrl": "https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/main/dist-exam-v8.10.4.apk,https://ghfast.top/https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/main/dist-exam-v8.10.4.apk,https://gh-proxy.com/https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/main/dist-exam-v8.10.4.apk,https://ghproxy.net/https://raw.githubusercontent.com/zhxlmzhx/henan-luoyang-exam/main/dist-exam-v8.10.4.apk,https://cdn.jsdelivr.net/gh/zhxlmzhx/henan-luoyang-exam@main/dist-exam-v8.10.4.apk?v=83",
+  "size": 2377078,
   "minSdk": 21,
   "targetSdk": 34,
   "force": false,
-  "notes": "重点内容：中医基础理论的大纲题、重点知识点、AI 出题已全部并入复习大纲，流程与实用人体学完全一致；随机练习和模拟考试默认两科混排，每次两科各占四到六成；每卷基础题稳定六成，其余为理解与拔高。本轮修复：本地记录一旦损坏会导致 App 卡在加载页、从重点大纲返回后首页科目被改掉、答完题 0.26 秒内退出会丢这一题、全站返回键和加减号等按钮太小不好点、灰色小字对比度不足、320 宽小屏首页科目卡溢出。AI 问答改了原文检索：问某个结构（如黄韧带）会直接定位到讲它的那一段，问某一章会按该章节目录作答，不再答成相邻结构或别的章。"
+  "notes": "新增：首页版本行多了「更新日志」，点开就是这个版本的事，按版本从新到旧排，最新一版带「当前版本」标记，读屏会按条目逐条念。\n上一版（8.10.3）：AI 问答修好答错对象的问题，问哪条韧带、哪块肌就只讲它，问某一章只在该章原文里找答案；教材原文不再被「图片结束」这类插图标注整段吞掉；本地记录损坏不再卡在加载页；从重点大纲返回后首页科目不再被改掉；答完题立刻退出也会记上；按钮放大、灰字加深、320 宽小屏不再溢出。\n复习大纲两科流程一致：中医基础理论与实用人体学都是科目、章、节、知识点、详情，每处都带大纲原话与教材原文。每卷基础题不少于六成，随机卷与模拟考两科混排。"
 }
